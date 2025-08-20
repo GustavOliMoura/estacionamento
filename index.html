@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Estacionamento</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Estacionamento</h1>
+    </header>
+    <main>
+        <div class="container">
+            <h2>Estacione aqui!</h2>
+            <p>Nossos preços variam entre 1 e 3 reais, com tempo limite de 2 horas. Deposite o valor desejado abaixo:</p>
+            <div class="tabela">
+                <table>
+                    <p>R$ 1 == 30 minutos</p>
+                    <p>R$ 1,75 == 1 hora</p>
+                    <p>R$ 3 == 2 horas</p>
+                </table>
+            </div>
+            <input id="placa" placeholder="Placa">
+            <input id="vdeposito" placeholder="Valor">
+            <button id="pagar" onclick="funcionario.guardar()">Pagar</button>
+            <h3 id="tempoEstacionado">Tempo restante:</h3>
+            <h3 id="troco"></h3>
+        </div>
+    </main>
+    <footer>
+        Estacionamento Gustavo Inc.
+    </footer>
+
+</body>
+
+</html>
